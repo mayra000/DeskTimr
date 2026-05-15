@@ -39,6 +39,7 @@ import { MainTimer } from './components/MainTimer'
 import { TimerControls } from './components/TimerControls'
 import { PostureToggle } from './components/PostureToggle'
 import { FactCarousel } from './components/FactCarousel'
+import { FooterContact } from './components/FooterContact'
 import { WeeklySummary } from './components/WeeklySummary'
 import { StandingGoalControl } from './components/StandingGoalControl'
 import { StandingWeekBadges } from './components/StandingWeekBadges'
@@ -326,11 +327,14 @@ function App() {
           />
         </>
       )}
-      <p className="app-privacy-note">
-        No account — desk timer logs, goals, and Pomodoro tasks stay in this
-        browser only. Clearing site data or using private browsing can reset
-        them.
-      </p>
+      <div className="app-page-end">
+        <p className="app-privacy-note">
+          No account — desk timer logs, goals, and Pomodoro tasks stay in this
+          browser only. Clearing site data or using private browsing can reset
+          them.
+        </p>
+        <FooterContact />
+      </div>
     </div>
   )
 }
